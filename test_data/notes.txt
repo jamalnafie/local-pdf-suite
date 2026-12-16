@@ -1,0 +1,4 @@
+Meeting notes
+- ship v1
+- QA pass
+- release checklist

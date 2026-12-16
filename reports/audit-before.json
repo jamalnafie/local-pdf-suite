@@ -1,0 +1,180 @@
+{
+ "base": "http://localhost:8000",
+ "viewports": [
+  {
+   "w": 375,
+   "h_scroll": false,
+   "scroll_w": 375,
+   "lcp_ms": 84,
+   "cls": 0,
+   "first_tool_top": 1118,
+   "requests": 3,
+   "bytes_kb": 258
+  },
+  {
+   "w": 390,
+   "h_scroll": false,
+   "scroll_w": 390,
+   "lcp_ms": 92,
+   "cls": 0,
+   "first_tool_top": 1029,
+   "requests": 3,
+   "bytes_kb": 258
+  },
+  {
+   "w": 768,
+   "h_scroll": false,
+   "scroll_w": 768,
+   "lcp_ms": 84,
+   "cls": 0,
+   "first_tool_top": 808,
+   "requests": 3,
+   "bytes_kb": 258
+  },
+  {
+   "w": 1024,
+   "h_scroll": false,
+   "scroll_w": 1024,
+   "lcp_ms": 88,
+   "cls": 0,
+   "first_tool_top": 714,
+   "requests": 3,
+   "bytes_kb": 258
+  },
+  {
+   "w": 1440,
+   "h_scroll": false,
+   "scroll_w": 1440,
+   "lcp_ms": 88,
+   "cls": 0,
+   "first_tool_top": 668,
+   "requests": 3,
+   "bytes_kb": 258
+  },
+  {
+   "w": 1920,
+   "h_scroll": false,
+   "scroll_w": 1920,
+   "lcp_ms": 88,
+   "cls": 0,
+   "first_tool_top": 668,
+   "requests": 3,
+   "bytes_kb": 258
+  },
+  {
+   "w": 2560,
+   "h_scroll": false,
+   "scroll_w": 2560,
+   "lcp_ms": 88,
+   "cls": 0,
+   "first_tool_top": 668,
+   "requests": 3,
+   "bytes_kb": 258
+  }
+ ],
+ "pages": [],
+ "bundle": [
+  {
+   "file": "index-fiMuyaLj.css",
+   "raw_kb": 12,
+   "gzip_kb": 3
+  },
+  {
+   "file": "index-L4fJUC7L.js",
+   "raw_kb": 245.2,
+   "gzip_kb": 76.7
+  }
+ ],
+ "axe": [
+  {
+   "label": "home-light",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 1,
+     "target": ".badge"
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "nodes": 31,
+     "target": "button[aria-label=\"Open Merge PDFs\"]"
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "nodes": 1,
+     "target": "html"
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "nodes": 4,
+     "target": "section"
+    }
+   ],
+   "passes": 34
+  },
+  {
+   "label": "home-dark",
+   "violations": [
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "nodes": 31,
+     "target": "button[aria-label=\"Open Merge PDFs\"]"
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "nodes": 1,
+     "target": "html"
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "nodes": 4,
+     "target": "section"
+    }
+   ],
+   "passes": 34
+  },
+  {
+   "label": "tool-merge",
+   "violations": [
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "nodes": 1,
+     "target": "html"
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "nodes": 3,
+     "target": ".tool-head"
+    }
+   ],
+   "passes": 31
+  },
+  {
+   "label": "tool-ocr-390",
+   "violations": [
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "nodes": 1,
+     "target": "html"
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "nodes": 4,
+     "target": ".tool-head"
+    }
+   ],
+   "passes": 34
+  }
+ ]
+}

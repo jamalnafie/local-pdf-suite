@@ -1,0 +1,41 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / frontend build
+node_modules/
+dist/
+playwright-report/
+test-results/
+
+# Hermes agent local state
+.hermes/
+
+# Logs & stray caches
+logs/
+*.log
+cache_ocr_test.png
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Secrets / local overrides (none present today — guard anyway)
+.env
+*.env.local
+
+# Portable Tesseract runtime — downloaded by scripts/setup_tesseract.py, too big for git
+backend/third_party/
+
+# Runtime document storage (uploads/outputs — privacy-critical, recreated on first run)
+backend/storage/
+
+# Development-session bookkeeping (not part of the product)
+PROGRESS.md
+PROJECT_STATE.md
+FEATURE_STATUS.json
+
+# REA evidence: keep the written report, never the captured third-party scripts
+reports/rea_scripts/

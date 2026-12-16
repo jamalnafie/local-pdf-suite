@@ -1,0 +1,110 @@
+{
+ "base": "http://localhost:8000",
+ "viewports": [
+  {
+   "w": 375,
+   "h_scroll": false,
+   "scroll_w": 375,
+   "lcp_ms": 80,
+   "cls": 0,
+   "first_tool_top": 772,
+   "requests": 3,
+   "bytes_kb": 270
+  },
+  {
+   "w": 390,
+   "h_scroll": false,
+   "scroll_w": 390,
+   "lcp_ms": 96,
+   "cls": 0,
+   "first_tool_top": 772,
+   "requests": 3,
+   "bytes_kb": 270
+  },
+  {
+   "w": 768,
+   "h_scroll": false,
+   "scroll_w": 768,
+   "lcp_ms": 84,
+   "cls": 0,
+   "first_tool_top": 595,
+   "requests": 3,
+   "bytes_kb": 270
+  },
+  {
+   "w": 1024,
+   "h_scroll": false,
+   "scroll_w": 1024,
+   "lcp_ms": 84,
+   "cls": 0,
+   "first_tool_top": 413,
+   "requests": 3,
+   "bytes_kb": 270
+  },
+  {
+   "w": 1440,
+   "h_scroll": false,
+   "scroll_w": 1440,
+   "lcp_ms": 92,
+   "cls": 0,
+   "first_tool_top": 413,
+   "requests": 3,
+   "bytes_kb": 270
+  },
+  {
+   "w": 1920,
+   "h_scroll": false,
+   "scroll_w": 1920,
+   "lcp_ms": 84,
+   "cls": 0,
+   "first_tool_top": 413,
+   "requests": 3,
+   "bytes_kb": 270
+  },
+  {
+   "w": 2560,
+   "h_scroll": false,
+   "scroll_w": 2560,
+   "lcp_ms": 80,
+   "cls": 0,
+   "first_tool_top": 413,
+   "requests": 3,
+   "bytes_kb": 270
+  }
+ ],
+ "pages": [],
+ "bundle": [
+  {
+   "file": "index-mBCPk-qm.css",
+   "raw_kb": 16.1,
+   "gzip_kb": 3.6
+  },
+  {
+   "file": "index-_yoSl6BJ.js",
+   "raw_kb": 252.8,
+   "gzip_kb": 78.9
+  }
+ ],
+ "axe": [
+  {
+   "label": "home-light",
+   "violations": [],
+   "passes": 38
+  },
+  {
+   "label": "home-dark",
+   "violations": [],
+   "passes": 38
+  },
+  {
+   "label": "tool-merge",
+   "violations": [],
+   "passes": 39
+  },
+  {
+   "label": "tool-ocr-390",
+   "violations": [],
+   "passes": 39
+  }
+ ]
+}
